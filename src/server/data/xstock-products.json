@@ -1,12 +1,18 @@
 {
-   "generatedAt": "2026-11-23",
+   "generatedAt": "2026-11-30",
    "source": "api.xstocks.fi, assets.backed.fi, documents.backed.fi",
    "products": {
       "A5G": {
          "symbol": "A5Gx",
          "isin": "CH1588660659",
          "underlyingIsin": "IE00BF0L3536",
-         "slug": ""
+         "slug": "aib-xstock"
+      },
+      "AAF": {
+         "symbol": "AAFx",
+         "isin": "CH1588658877",
+         "underlyingIsin": "GB00BKDRYJ47",
+         "slug": "airtel-africa-xstock"
       },
       "AAL": {
          "symbol": "AALx",
@@ -38,6 +44,12 @@
          "underlyingIsin": "US00287Y1091",
          "slug": "abbvie-xstock"
       },
+      "ABDN": {
+         "symbol": "ABDNx",
+         "isin": "CH1588658885",
+         "underlyingIsin": "GB00BF8Q6K64",
+         "slug": "aberdeen-xstock"
+      },
       "ABF": {
          "symbol": "ABFx",
          "isin": "CH1588658893",
@@ -48,7 +60,7 @@
          "symbol": "ABI.BEx",
          "isin": "CH1588659784",
          "underlyingIsin": "BE0974293251",
-         "slug": ""
+         "slug": "anheuser-busch-inbev-sa-nv-xstock"
       },
       "ABNB": {
          "symbol": "ABNBx",
@@ -60,7 +72,7 @@
          "symbol": "ABNx",
          "isin": "CH1588660352",
          "underlyingIsin": "NL0011540547",
-         "slug": ""
+         "slug": "abn-amro-bank-xstock"
       },
       "ABT": {
          "symbol": "ABTx",
@@ -72,7 +84,7 @@
          "symbol": "ACA.FRx",
          "isin": "CH1588660030",
          "underlyingIsin": "FR0000045072",
-         "slug": ""
+         "slug": "credit-agricole-xstock"
       },
       "ACGL": {
          "symbol": "ACGLx",
@@ -102,13 +114,13 @@
          "symbol": "ACS.ESx",
          "isin": "CH1588660410",
          "underlyingIsin": "ES0167050915",
-         "slug": ""
+         "slug": "acs-actividades-de-construccion-y-servicios-xstock"
       },
       "AD.NL": {
          "symbol": "AD.NLx",
          "isin": "CH1588660402",
          "underlyingIsin": "NL0011794037",
-         "slug": ""
+         "slug": "koninklijke-ahold-delhaize-xstock"
       },
       "ADBE": {
          "symbol": "ADBEx",
@@ -168,7 +180,7 @@
          "symbol": "ADYENx",
          "isin": "CH1588660386",
          "underlyingIsin": "NL0012969182",
-         "slug": ""
+         "slug": "adyen-xstock"
       },
       "AEE": {
          "symbol": "AEEx",
@@ -186,7 +198,7 @@
          "symbol": "AENAx",
          "isin": "CH1588660261",
          "underlyingIsin": "ES0105046017",
-         "slug": ""
+         "slug": "aena-sme-xstock"
       },
       "AEP": {
          "symbol": "AEPx",
@@ -240,7 +252,7 @@
          "symbol": "AI.FRx",
          "isin": "CH1588659867",
          "underlyingIsin": "FR0000120073",
-         "slug": ""
+         "slug": "air-liquide-xstock"
       },
       "AIG": {
          "symbol": "AIGx",
@@ -420,7 +432,7 @@
          "symbol": "AMS.ESx",
          "isin": "CH1588660527",
          "underlyingIsin": "ES0109067019",
-         "slug": ""
+         "slug": "amadeus-it-xstock"
       },
       "AMTM": {
          "symbol": "AMTMx",
@@ -576,7 +588,7 @@
          "symbol": "ASM.NLx",
          "isin": "CH1588660246",
          "underlyingIsin": "NL0000334118",
-         "slug": ""
+         "slug": "asm-international-xstock"
       },
       "ASML": {
          "symbol": "ASMLx",
@@ -756,7 +768,7 @@
          "symbol": "BAMIx",
          "isin": "CH1588660493",
          "underlyingIsin": "IT0005218380",
-         "slug": ""
+         "slug": "banco-bpm-xstock"
       },
       "BAM": {
          "symbol": "BAMx",
@@ -810,7 +822,7 @@
          "symbol": "BBVAx",
          "isin": "CH1588659818",
          "underlyingIsin": "ES0113211835",
-         "slug": ""
+         "slug": "banco-bilbao-vizcaya-argentaria-xstock"
       },
       "BBWI": {
          "symbol": "BBWIx",
@@ -972,13 +984,13 @@
          "symbol": "BN.FRx",
          "isin": "CH1588660170",
          "underlyingIsin": "FR0000120644",
-         "slug": ""
+         "slug": "danone-xstock"
       },
       "BNP": {
          "symbol": "BNPx",
          "isin": "CH1588659842",
          "underlyingIsin": "FR0000131104",
-         "slug": ""
+         "slug": "bnp-paribas-xstock"
       },
       "BNR.DE": {
          "symbol": "BNR.DEx",
@@ -1014,7 +1026,7 @@
          "symbol": "BPEx",
          "isin": "CH1588660378",
          "underlyingIsin": "IT0000066123",
-         "slug": ""
+         "slug": "bper-banca-xstock"
       },
       "BPOP": {
          "symbol": "BPOPx",
@@ -1088,6 +1100,12 @@
          "underlyingIsin": "US08265T2087",
          "slug": "bentley-systems-xstock"
       },
+      "BT.A": {
+         "symbol": "BT.Ax",
+         "isin": "CH1588659024",
+         "underlyingIsin": "GB0030913577",
+         "slug": "bt-xstock"
+      },
       "BTBT": {
          "symbol": "BTBTx",
          "isin": "CH1473121411",
@@ -1152,7 +1170,7 @@
          "symbol": "CABKx",
          "isin": "CH1588659909",
          "underlyingIsin": "ES0140609019",
-         "slug": ""
+         "slug": "caixabank-xstock"
       },
       "CACC": {
          "symbol": "CACCx",
@@ -1472,6 +1490,12 @@
          "underlyingIsin": "US1258961002",
          "slug": "cms-energy-xstock"
       },
+      "CNA.GB": {
+         "symbol": "CNA.GBx",
+         "isin": "CH1588658786",
+         "underlyingIsin": "GB00B033F229",
+         "slug": "centrica-xstock"
+      },
       "CNA": {
          "symbol": "CNAx",
          "isin": "CH1588661194",
@@ -1704,13 +1728,19 @@
          "symbol": "CSx",
          "isin": "CH1588659883",
          "underlyingIsin": "FR0000120628",
-         "slug": ""
+         "slug": "axa-xstock"
       },
       "CTAS": {
          "symbol": "CTASx",
          "isin": "CH1580493604",
          "underlyingIsin": "US1729081059",
          "slug": "cintas-xstock"
+      },
+      "CTEC.GB": {
+         "symbol": "CTEC.GBx",
+         "isin": "CH1588659057",
+         "underlyingIsin": "GB00BD3VFW73",
+         "slug": "convatec-xstock"
       },
       "CTSH": {
          "symbol": "CTSHx",
@@ -1729,6 +1759,12 @@
          "isin": "CH1588662226",
          "underlyingIsin": "US2296631094",
          "slug": "cubesmart-xstock"
+      },
+      "CURY": {
+         "symbol": "CURYx",
+         "isin": "CH1588659651",
+         "underlyingIsin": "GB00B4Y7R145",
+         "slug": "currys-xstock"
       },
       "CUZ": {
          "symbol": "CUZx",
@@ -1872,7 +1908,7 @@
          "symbol": "DG.FRx",
          "isin": "CH1588659941",
          "underlyingIsin": "FR0000125486",
-         "slug": ""
+         "slug": "vinci-xstock"
       },
       "DGE": {
          "symbol": "DGEx",
@@ -2022,7 +2058,7 @@
          "symbol": "DSY.FRx",
          "isin": "CH1588660394",
          "underlyingIsin": "FR0014003TT8",
-         "slug": ""
+         "slug": "dassault-systemes-xstock"
       },
       "DTE.DE": {
          "symbol": "DTE.DEx",
@@ -2094,7 +2130,7 @@
          "symbol": "EBS.ATx",
          "isin": "CH1588660121",
          "underlyingIsin": "AT0000652011",
-         "slug": ""
+         "slug": "erste-group-bank-xstock"
       },
       "ECG": {
          "symbol": "ECGx",
@@ -2112,7 +2148,7 @@
          "symbol": "EDPx",
          "isin": "CH1588660634",
          "underlyingIsin": "PTEDP0AM0009",
-         "slug": ""
+         "slug": "edp-energias-de-portugal-xstock"
       },
       "EDV.GB": {
          "symbol": "EDV.GBx",
@@ -2166,7 +2202,7 @@
          "symbol": "EL.FRx",
          "isin": "CH1588659933",
          "underlyingIsin": "FR0000121667",
-         "slug": ""
+         "slug": "essilorluxottica-xstock"
       },
       "ELAN": {
          "symbol": "ELANx",
@@ -2178,7 +2214,7 @@
          "symbol": "ELE.ESx",
          "isin": "CH1588660196",
          "underlyingIsin": "ES0130670112",
-         "slug": ""
+         "slug": "endesa-s-a-xstock"
       },
       "ELF": {
          "symbol": "ELFx",
@@ -2232,13 +2268,13 @@
          "symbol": "ENELx",
          "isin": "CH1588659875",
          "underlyingIsin": "IT0003128367",
-         "slug": ""
+         "slug": "enel-xstock"
       },
       "ENGI": {
          "symbol": "ENGIx",
          "isin": "CH1588659958",
          "underlyingIsin": "FR0010208488",
-         "slug": ""
+         "slug": "engie-xstock"
       },
       "ENHA": {
          "symbol": "ENHAx",
@@ -2250,7 +2286,7 @@
          "symbol": "ENIx",
          "isin": "CH1588659974",
          "underlyingIsin": "IT0003132476",
-         "slug": ""
+         "slug": "eni-xstock"
       },
       "ENPH": {
          "symbol": "ENPHx",
@@ -2286,7 +2322,7 @@
          "symbol": "ENx",
          "isin": "CH1588660626",
          "underlyingIsin": "FR0000120503",
-         "slug": ""
+         "slug": "bouygues-xstock"
       },
       "EOAN": {
          "symbol": "EOANx",
@@ -2564,12 +2600,6 @@
          "underlyingIsin": "US3156161024",
          "slug": "f5-xstock"
       },
-      "FGDL": {
-         "symbol": "FGDLx",
-         "isin": "CH1500008862",
-         "underlyingIsin": "US35473M1053",
-         "slug": "franklin-responsibly-sourced-gold-etf-xstock"
-      },
       "FHB": {
          "symbol": "FHBx",
          "isin": "CH1588664339",
@@ -2796,7 +2826,7 @@
          "symbol": "G.ITx",
          "isin": "CH1588659966",
          "underlyingIsin": "IT0000062072",
-         "slug": ""
+         "slug": "generali-xstock"
       },
       "G1A": {
          "symbol": "G1Ax",
@@ -2904,7 +2934,7 @@
          "symbol": "GLE.FRx",
          "isin": "CH1588660006",
          "underlyingIsin": "FR0000130809",
-         "slug": ""
+         "slug": "societe-generale-xstock"
       },
       "GLEN": {
          "symbol": "GLENx",
@@ -3092,6 +3122,12 @@
          "underlyingIsin": "US4461501045",
          "slug": "huntington-bancshares-xstock"
       },
+      "HBR.GB": {
+         "symbol": "HBR.GBx",
+         "isin": "CH1588659503",
+         "underlyingIsin": "GB00BMBVGQ36",
+         "slug": "harbour-energy-xstock"
+      },
       "HCA": {
          "symbol": "HCAx",
          "isin": "CH1580493513",
@@ -3114,7 +3150,7 @@
          "symbol": "HEIAx",
          "isin": "CH1588660212",
          "underlyingIsin": "NL0000009165",
-         "slug": ""
+         "slug": "heineken-xstock"
       },
       "HEI": {
          "symbol": "HEIx",
@@ -3228,7 +3264,7 @@
          "symbol": "HOx",
          "isin": "CH1588660055",
          "underlyingIsin": "FR0000121329",
-         "slug": ""
+         "slug": "thales-xstock"
       },
       "HPE": {
          "symbol": "HPEx",
@@ -3342,7 +3378,7 @@
          "symbol": "IBEx",
          "isin": "CH1588659800",
          "underlyingIsin": "ES0144580Y14",
-         "slug": ""
+         "slug": "iberdrola-xstock"
       },
       "IBKR": {
          "symbol": "IBKRx",
@@ -3468,7 +3504,7 @@
          "symbol": "INGAx",
          "isin": "CH1588659917",
          "underlyingIsin": "NL0011821202",
-         "slug": ""
+         "slug": "ing-groep-xstock"
       },
       "INGM": {
          "symbol": "INGMx",
@@ -3576,7 +3612,7 @@
          "symbol": "ISPx",
          "isin": "CH1588659859",
          "underlyingIsin": "IT0000072618",
-         "slug": ""
+         "slug": "intesa-sanpaolo-xstock"
       },
       "ISRG": {
          "symbol": "ISRGx",
@@ -3606,7 +3642,7 @@
          "symbol": "ITX.ESx",
          "isin": "CH1588659719",
          "underlyingIsin": "ES0148396007",
-         "slug": ""
+         "slug": "industria-de-diseno-textil-xstock"
       },
       "IT": {
          "symbol": "ITx",
@@ -3714,7 +3750,7 @@
          "symbol": "KBCx",
          "isin": "CH1588660071",
          "underlyingIsin": "BE0003565737",
-         "slug": ""
+         "slug": "kbc-xstock"
       },
       "KBR": {
          "symbol": "KBRx",
@@ -3738,7 +3774,7 @@
          "symbol": "KERx",
          "isin": "CH1588660337",
          "underlyingIsin": "FR0000121485",
-         "slug": ""
+         "slug": "kering-xstock"
       },
       "KEX": {
          "symbol": "KEXx",
@@ -3810,7 +3846,7 @@
          "symbol": "KNEBVx",
          "isin": "CH1588660469",
          "underlyingIsin": "FI0009013403",
-         "slug": ""
+         "slug": "kone-class-xstock"
       },
       "KNSL": {
          "symbol": "KNSLx",
@@ -3906,7 +3942,7 @@
          "symbol": "LDOx",
          "isin": "CH1588660345",
          "underlyingIsin": "IT0003856405",
-         "slug": ""
+         "slug": "leonardo-xstock"
       },
       "LEA": {
          "symbol": "LEAx",
@@ -4050,7 +4086,7 @@
          "symbol": "LRx",
          "isin": "CH1588660295",
          "underlyingIsin": "FR0010307819",
-         "slug": ""
+         "slug": "legrand-xstock"
       },
       "LSCC": {
          "symbol": "LSCCx",
@@ -4164,7 +4200,7 @@
          "symbol": "MC.FRx",
          "isin": "CH1588659669",
          "underlyingIsin": "FR0000121014",
-         "slug": ""
+         "slug": "lvmh-moet-hennessy-louis-vuitton-xstock"
       },
       "MCD": {
          "symbol": "MCDx",
@@ -4314,7 +4350,7 @@
          "symbol": "MLx",
          "isin": "CH1588660535",
          "underlyingIsin": "FR001400AJ45",
-         "slug": ""
+         "slug": "michelin-xstock"
       },
       "MMM": {
          "symbol": "MMMx",
@@ -4536,7 +4572,7 @@
          "symbol": "MTx",
          "isin": "CH1588660113",
          "underlyingIsin": "LU1598757687",
-         "slug": ""
+         "slug": "arcelormittal-xstock"
       },
       "MUSA": {
          "symbol": "MUSAx",
@@ -4590,7 +4626,7 @@
          "symbol": "NDA.FIx",
          "isin": "CH1588660048",
          "underlyingIsin": "FI4000297767",
-         "slug": ""
+         "slug": "nordea-bank-abp-xstock"
       },
       "NDAQ": {
          "symbol": "NDAQx",
@@ -4620,7 +4656,7 @@
          "symbol": "NESTEx",
          "isin": "CH1588660568",
          "underlyingIsin": "FI0009013296",
-         "slug": ""
+         "slug": "neste-xstock"
       },
       "NET": {
          "symbol": "NETx",
@@ -4680,7 +4716,7 @@
          "symbol": "NN.NLx",
          "isin": "CH1588660576",
          "underlyingIsin": "NL0010773842",
-         "slug": ""
+         "slug": "nn-xstock"
       },
       "NNN": {
          "symbol": "NNNx",
@@ -4698,7 +4734,7 @@
          "symbol": "NOKIAx",
          "isin": "CH1588660139",
          "underlyingIsin": "FI0009000681",
-         "slug": ""
+         "slug": "nokia-xstock"
       },
       "NOV": {
          "symbol": "NOVx",
@@ -4920,13 +4956,13 @@
          "symbol": "OR.FRx",
          "isin": "CH1588659685",
          "underlyingIsin": "FR0000120321",
-         "slug": ""
+         "slug": "loreal-xstock"
       },
       "ORA.FR": {
          "symbol": "ORA.FRx",
          "isin": "CH1588660188",
          "underlyingIsin": "FR0000133308",
-         "slug": ""
+         "slug": "orange-xstock"
       },
       "ORCL": {
          "symbol": "ORCLx",
@@ -5118,7 +5154,7 @@
          "symbol": "PHIAx",
          "isin": "CH1588660543",
          "underlyingIsin": "NL0000009538",
-         "slug": ""
+         "slug": "koninklijke-philips-xstock"
       },
       "PHM": {
          "symbol": "PHMx",
@@ -5280,7 +5316,7 @@
          "symbol": "PRYx",
          "isin": "CH1588660287",
          "underlyingIsin": "IT0004176001",
-         "slug": ""
+         "slug": "prysmian-xstock"
       },
       "PR": {
          "symbol": "PRx",
@@ -5316,7 +5352,7 @@
          "symbol": "PST.ITx",
          "isin": "CH1588660329",
          "underlyingIsin": "IT0003796171",
-         "slug": ""
+         "slug": "poste-italiane-xstock"
       },
       "PSX": {
          "symbol": "PSXx",
@@ -5334,7 +5370,7 @@
          "symbol": "PUB.FRx",
          "isin": "CH1588660519",
          "underlyingIsin": "FR0000130577",
-         "slug": ""
+         "slug": "publicis-groupe-xstock"
       },
       "PVH": {
          "symbol": "PVHx",
@@ -5490,7 +5526,7 @@
          "symbol": "REPx",
          "isin": "CH1588660451",
          "underlyingIsin": "ES0173516115",
-         "slug": ""
+         "slug": "repsol-xstock"
       },
       "REXR": {
          "symbol": "REXRx",
@@ -5610,7 +5646,7 @@
          "symbol": "RMSx",
          "isin": "CH1588659727",
          "underlyingIsin": "FR0000052292",
-         "slug": ""
+         "slug": "hermes-international-xstock"
       },
       "RMV": {
          "symbol": "RMVx",
@@ -5766,7 +5802,7 @@
          "symbol": "SAFx",
          "isin": "CH1588659776",
          "underlyingIsin": "FR0000073272",
-         "slug": ""
+         "slug": "safran-xstock"
       },
       "SAIA": {
          "symbol": "SAIAx",
@@ -5790,19 +5826,19 @@
          "symbol": "SAMPOx",
          "isin": "CH1588660501",
          "underlyingIsin": "FI4000552500",
-         "slug": ""
+         "slug": "sampo-xstock"
       },
       "SAN.ES": {
          "symbol": "SAN.ESx",
          "isin": "CH1588659701",
          "underlyingIsin": "ES0113900J37",
-         "slug": ""
+         "slug": "banco-santander-xstock"
       },
       "SAN.FR": {
          "symbol": "SAN.FRx",
          "isin": "CH1588659891",
          "underlyingIsin": "FR0000120578",
-         "slug": ""
+         "slug": "sanofi-xstock"
       },
       "SANM": {
          "symbol": "SANMx",
@@ -5934,7 +5970,7 @@
          "symbol": "SGOx",
          "isin": "CH1588660253",
          "underlyingIsin": "FR0000125007",
-         "slug": ""
+         "slug": "compagnie-de-saint-gobain-xstock"
       },
       "SHAZ": {
          "symbol": "SHAZx",
@@ -6192,7 +6228,7 @@
          "symbol": "SRG.ITx",
          "isin": "CH1588660618",
          "underlyingIsin": "IT0003153415",
-         "slug": ""
+         "slug": "snam-xstock"
       },
       "SSB": {
          "symbol": "SSBx",
@@ -6252,7 +6288,7 @@
          "symbol": "STMMIx",
          "isin": "CH1588660204",
          "underlyingIsin": "NL0000226223",
-         "slug": ""
+         "slug": "stmicroelectronics-xstock"
       },
       "STRC": {
          "symbol": "STRCx",
@@ -6288,7 +6324,7 @@
          "symbol": "SU.FRx",
          "isin": "CH1588659735",
          "underlyingIsin": "FR0000121972",
-         "slug": ""
+         "slug": "schneider-electric-xstock"
       },
       "SUI": {
          "symbol": "SUIx",
@@ -6534,7 +6570,7 @@
          "symbol": "TRN.ITx",
          "isin": "CH1588660592",
          "underlyingIsin": "IT0003242622",
-         "slug": ""
+         "slug": "terna-xstock"
       },
       "TROW": {
          "symbol": "TROWx",
@@ -6606,7 +6642,7 @@
          "symbol": "TTEx",
          "isin": "CH1588659768",
          "underlyingIsin": "FR0000120271",
-         "slug": ""
+         "slug": "totalenergies-xstock"
       },
       "TTMI": {
          "symbol": "TTMIx",
@@ -6684,13 +6720,13 @@
          "symbol": "UCB.BEx",
          "isin": "CH1588660220",
          "underlyingIsin": "BE0003739530",
-         "slug": ""
+         "slug": "ucb-xstock"
       },
       "UCG": {
          "symbol": "UCGx",
          "isin": "CH1588659834",
          "underlyingIsin": "IT0005239360",
-         "slug": ""
+         "slug": "unicredit-xstock"
       },
       "UDR": {
          "symbol": "UDRx",
@@ -6744,7 +6780,7 @@
          "symbol": "UMGx",
          "isin": "CH1588660436",
          "underlyingIsin": "NL0015000IY2",
-         "slug": ""
+         "slug": "universal-music-xstock"
       },
       "UNH": {
          "symbol": "UNHx",
@@ -6882,7 +6918,7 @@
          "symbol": "VIEx",
          "isin": "CH1588660485",
          "underlyingIsin": "FR0000124141",
-         "slug": ""
+         "slug": "veolia-environnement-xstock"
       },
       "VIK": {
          "symbol": "VIKx",

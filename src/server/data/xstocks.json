@@ -1,5 +1,5 @@
 {
-   "generatedAt": "2026-11-23",
+   "generatedAt": "2026-11-30",
    "source": "stockanalysis.com, nasdaqtrader.com",
    "listings": {
       "A": {
@@ -372,6 +372,12 @@
          "name": "Anthropic, PBC",
          "exchange": "",
          "type": "stock",
+         "subtype": ""
+      },
+      "ANTO": {
+         "name": "Direxion Daily Anthropic Bull 2X ETF",
+         "exchange": "",
+         "type": "etf",
          "subtype": ""
       },
       "AON": {
