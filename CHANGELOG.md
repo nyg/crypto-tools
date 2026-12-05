@@ -1,6 +1,26 @@
 # Changelog
 
 
+## [1.5.0](https://github.com/nyg/crypto-tools/compare/v1.4.1..v1.5.0) - 2026-12-05
+
+### ⛰️  Features
+
+- [`86be71b`](https://github.com/nyg/crypto-tools/commit/86be71bc8da94808974f4cb42651f454530b4cb6) *(kraken)* Include fees in the aggregated trades average price ([#368](https://github.com/nyg/crypto-tools/issues/368))
+
+### 🐛 Bug Fixes
+
+- [`d46f7d0`](https://github.com/nyg/crypto-tools/commit/d46f7d08cde83f46564266a28a3055fcae4cdb54) *(deps)* Update all stable non-major dependencies ([#364](https://github.com/nyg/crypto-tools/issues/364))
+
+### ⚙️ Miscellaneous
+
+- [`3a6cd7c`](https://github.com/nyg/crypto-tools/commit/3a6cd7ce04e5ca123113244efba25bf9b5fc7b5e) *(xstocks)* Refresh the reference data ([#363](https://github.com/nyg/crypto-tools/issues/363))
+- [`7cb8e51`](https://github.com/nyg/crypto-tools/commit/7cb8e517522a2813b044c5100c44cf87bb6df0c7) Call the shared Electrobun CI and release workflows ([#367](https://github.com/nyg/crypto-tools/issues/367))
+- [`d040691`](https://github.com/nyg/crypto-tools/commit/d0406911533b1592d8c2ae617a3727d8d7536d3d) *(deps)* Lock file maintenance ([#366](https://github.com/nyg/crypto-tools/issues/366))
+- [`d92b9d1`](https://github.com/nyg/crypto-tools/commit/d92b9d1f99bf47b0040a7e3ada3211bfd84dc269) Auto-merge the xStocks refresh unless an ETF needs a subtype ([#365](https://github.com/nyg/crypto-tools/issues/365))
+- [`76c1158`](https://github.com/nyg/crypto-tools/commit/76c11588ae853892080f8f240b1fc039ffdf5e6f) *(xstocks)* Refresh the reference data ([#362](https://github.com/nyg/crypto-tools/issues/362))
+- [`5d05e9e`](https://github.com/nyg/crypto-tools/commit/5d05e9e8c5c459dc0035f9c3c518c9763f35e9ff) *(xstocks)* Refresh the reference data ([#361](https://github.com/nyg/crypto-tools/issues/361))
+- [`00ea6b3`](https://github.com/nyg/crypto-tools/commit/00ea6b3415c9d4bcdbb9c14b44ca4c2e9075c15a) Use the shared ESLint config ([#360](https://github.com/nyg/crypto-tools/issues/360))
+
 ## [1.4.1](https://github.com/nyg/crypto-tools/compare/v1.4.0..v1.4.1) - 2026-11-13
 
 ### 🐛 Bug Fixes

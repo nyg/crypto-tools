@@ -1,6 +1,6 @@
 {
    "name": "crypto-tools",
-   "version": "1.4.1",
+   "version": "1.5.0",
    "description": "miscellaneous cryptocurrency tools (formerly binance-staking-overview).",
    "type": "module",
    "repository": {
