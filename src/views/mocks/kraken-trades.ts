@@ -164,7 +164,8 @@ function asOrder(orderKey: string, trades: MockTrade[]): Order {
    const volume = sum('vol')
    const cost = sum('cost')
    const fee = sum('fee')
-   const price = volume.eq(0) ? Big(0) : cost.div(volume)
+   const netCost = first.type === 'sell' ? cost.minus(fee) : cost.plus(fee)
+   const price = volume.eq(0) ? Big(0) : netCost.div(volume)
    const priceDecimals = Math.max(2, ...trades.map(trade => decimalCount(trade.price)))
 
    return {
@@ -181,7 +182,7 @@ function asOrder(orderKey: string, trades: MockTrade[]): Order {
       volume: volume.toString(),
       cost: cost.toString(),
       fee: fee.toString(),
-      netCost: (first.type === 'sell' ? cost.minus(fee) : cost.plus(fee)).toString(),
+      netCost: netCost.toString(),
       price: price.toFixed(priceDecimals),
       margin: trades.some(trade => Number(trade.margin) !== 0),
       misc: first.misc
@@ -292,7 +293,7 @@ function convertOrders(orders: Order[], targetQuote: string): ConvertedTotals {
       cost: cost.toFixed(),
       fee: fee.toFixed(),
       netCost: netCost.toFixed(),
-      price: volume.eq(0) ? null : cost.div(volume).toFixed(),
+      price: volume.eq(0) ? null : netCost.div(volume).toFixed(),
       converted,
       unconverted: [...unconverted].map(([quoteAsset, left]) => ({ quoteAsset, volume: left.toFixed() }))
    }
@@ -343,7 +344,7 @@ function asSummarySide(side: SideFold, targetQuote: string): SummarySide {
          cost: totals.cost.toString(),
          fee: totals.fee.toString(),
          netCost: totals.netCost.toString(),
-         price: totals.volume.eq(0) ? '0' : totals.cost.div(totals.volume).toFixed(totals.decimals)
+         price: totals.volume.eq(0) ? '0' : totals.netCost.div(totals.volume).toFixed(totals.decimals)
       })),
       totals: convertOrders(side.orders, targetQuote)
    }
@@ -389,7 +390,7 @@ function asAggregation(run: { direction: string, orders: Order[] }, index: numbe
          cost: totals.cost.toString(),
          fee: totals.fee.toString(),
          netCost: totals.netCost.toString(),
-         price: totals.volume.eq(0) ? '0' : totals.cost.div(totals.volume).toFixed(totals.decimals)
+         price: totals.volume.eq(0) ? '0' : totals.netCost.div(totals.volume).toFixed(totals.decimals)
       })),
       totals: convertOrders(orders, targetQuote),
       orders

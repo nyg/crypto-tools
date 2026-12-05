@@ -85,7 +85,7 @@ describe('convertOrders', () => {
       ], 'EUR', rateLookup([]))
 
       expect(totals).toEqual({
-         volume: '0.3', cost: '0.3', fee: '0.03', netCost: '0.33', price: '1', converted: false, unconverted: []
+         volume: '0.3', cost: '0.3', fee: '0.03', netCost: '0.33', price: '1.1', converted: false, unconverted: []
       })
    })
 
@@ -96,7 +96,7 @@ describe('convertOrders', () => {
       const totals = convertOrders([order('EUR', monday), order('EUR', tuesday)], 'USD', rateOn)
 
       expect(totals).toEqual({
-         volume: '2', cost: '230', fee: '2.3', netCost: '232.3', price: '115', converted: true, unconverted: []
+         volume: '2', cost: '230', fee: '2.3', netCost: '232.3', price: '116.15', converted: true, unconverted: []
       })
    })
 
@@ -107,7 +107,7 @@ describe('convertOrders', () => {
       const totals = convertOrders([order('EUR', monday), order('USD', monday)], 'CHF', rateOn)
 
       expect(totals.cost).toBe('168')
-      expect(totals.price).toBe('84')
+      expect(totals.price).toBe('84.84')
       expect(totals.converted).toBe(true)
    })
 

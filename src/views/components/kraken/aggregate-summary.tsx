@@ -17,12 +17,13 @@ const decimalsOf = (quotes: QuoteTotals[], key: 'volume' | 'cost' | 'price', min
 // and the net price stops being about the range.
 const NET_FLOOR = 1 / 3
 
-const VWAP_HINT = 'Volume-weighted average price: the average price paid or received per unit, with the bigger orders counting more than the smaller ones.'
+const VWAP_HINT = 'Volume-weighted average price: the average price paid or received per unit, with the bigger orders counting more than the smaller ones. Fees are included: a buy\'s fee adds to what it paid, and a sell\'s comes off what it received.'
 
 const asTotals = (totals: ConvertedTotals) => ({
    volume: Big(totals.volume),
    cost: Big(totals.cost),
    fee: Big(totals.fee),
+   netCost: Big(totals.netCost),
    price: totals.price === null ? null : Big(totals.price),
    converted: totals.converted,
    missing: totals.unconverted.map(left => left.quoteAsset)
@@ -56,6 +57,7 @@ export default function AggregateSummary({
    const volume = bought.volume.minus(sold.volume)
    const cost = bought.cost.minus(sold.cost)
    const fee = bought.fee.plus(sold.fee)
+   const netCost = bought.netCost.minus(sold.netCost)
 
    const volumeDecimals = decimalsOf(allQuotes, 'volume', 8)
    const costDecimals = decimalsOf(allQuotes, 'cost', 2)
@@ -71,7 +73,7 @@ export default function AggregateSummary({
    const traded = bought.volume.plus(sold.volume)
    const cancelled = traded.eq(0) || volume.abs().lt(traded.times(NET_FLOOR))
 
-   const netRatio = cancelled ? null : cost.div(volume)
+   const netRatio = cancelled ? null : netCost.div(volume)
    const netPrice = netRatio === null || netRatio.lte(0) ? null : netRatio
 
    const netPriceTitle = netPrice !== null || traded.eq(0)
