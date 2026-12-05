@@ -17,7 +17,7 @@ const decimalsOf = (quotes: QuoteTotals[], key: 'volume' | 'cost' | 'price', min
 // and the net price stops being about the range.
 const NET_FLOOR = 1 / 3
 
-const VWAP_HINT = 'Volume-weighted average price: the average price paid or received per unit, with the bigger orders counting more than the smaller ones. Fees are included: a buy\'s fee adds to what it paid, and a sell\'s comes off what it received.'
+const VWAP_HINT = 'Volume-weighted average price: the average price per unit, with bigger orders counting more. Fees included.'
 
 const asTotals = (totals: ConvertedTotals) => ({
    volume: Big(totals.volume),

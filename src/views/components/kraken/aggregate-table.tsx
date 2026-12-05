@@ -22,7 +22,7 @@ const sideColours: Record<string, string> = {
    sell: 'bg-rose-600/10 text-rose-700 dark:bg-rose-400/15 dark:text-rose-300'
 }
 
-const PRICE_HINT = 'Volume-weighted average price, fees included: a buy\'s fee adds to what it paid, and a sell\'s comes off what it received.'
+const PRICE_HINT = 'Volume-weighted average price: the average price per unit, with bigger orders counting more. Fees included.'
 
 const decimalsIn = (value: string) => (String(value).split('.')[1] ?? '').length
 
