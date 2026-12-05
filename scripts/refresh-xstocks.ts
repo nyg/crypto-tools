@@ -52,6 +52,7 @@ const subtypeOverrides: Record<string, string> = {
    PALL: "commodity-trust",
    PPLT: "commodity-trust",
    FGDL: "commodity-trust",
+   ANTO: "leveraged",
    BITX: "leveraged",
    SOXL: "leveraged",
    TQQQ: "leveraged",
