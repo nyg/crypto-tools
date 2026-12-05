@@ -378,7 +378,7 @@
          "name": "Direxion Daily Anthropic Bull 2X ETF",
          "exchange": "",
          "type": "etf",
-         "subtype": ""
+         "subtype": "leveraged"
       },
       "AON": {
          "name": "Aon plc",
