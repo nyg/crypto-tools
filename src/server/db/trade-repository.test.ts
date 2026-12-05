@@ -104,6 +104,20 @@ describe('queryAggregations', () => {
       expect(rows.flatMap(row => row.orders.map(order => order.pair))).toEqual(['MATIC/EUR', 'POL/EUR'])
    })
 
+   test('averages the price with the fee, added to a buy and taken off a sell', () => {
+
+      const repository = repositoryOf('fee-in-price', [
+         trade('A', 'BTC/EUR', monday + HOUR_MS, { vol: '2', cost: '200', fee: '2' }),
+         trade('B', 'BTC/EUR', tuesday + HOUR_MS, { type: 'sell', vol: '2', cost: '200', fee: '2' })
+      ])
+
+      const { rows, summary } = repository.queryAggregations({ filters: { base: 'BTC', quote: 'EUR', order: 'asc' } })
+
+      expect(rows.map(row => row.orders.map(order => order.price))).toEqual([['101.00'], ['99.00']])
+      expect(rows.map(row => row.quotes.map(quote => quote.price))).toEqual([['101.00'], ['99.00']])
+      expect([summary.buy.totals.price, summary.sell.totals.price]).toEqual(['101', '99'])
+   })
+
    test('merges the same orders into the same runs whichever fiat quote is selected', () => {
 
       const repository = repositoryOf('same-runs', mixedQuotes)
@@ -127,14 +141,14 @@ describe('queryAggregations', () => {
       const inChf = repository.queryAggregations({ filters: { base: 'BTC', quote: 'CHF', includeAllQuotes: true, order: 'asc' } })
 
       expect(inUsd.rows.map(row => row.totals)).toEqual([
-         { volume: '2', cost: '210', fee: '2.1', netCost: '212.1', price: '105', converted: true, unconverted: [] },
-         { volume: '1', cost: '160', fee: '1.6', netCost: '158.4', price: '160', converted: true, unconverted: [] },
-         { volume: '1', cost: '120', fee: '1.2', netCost: '121.2', price: '120', converted: true, unconverted: [] }
+         { volume: '2', cost: '210', fee: '2.1', netCost: '212.1', price: '106.05', converted: true, unconverted: [] },
+         { volume: '1', cost: '160', fee: '1.6', netCost: '158.4', price: '158.4', converted: true, unconverted: [] },
+         { volume: '1', cost: '120', fee: '1.2', netCost: '121.2', price: '121.2', converted: true, unconverted: [] }
       ])
       expect(inChf.rows.map(row => row.totals)).toEqual([
-         { volume: '2', cost: '168', fee: '1.68', netCost: '169.68', price: '84', converted: true, unconverted: [] },
-         { volume: '1', cost: '100', fee: '1', netCost: '99', price: '100', converted: false, unconverted: [] },
-         { volume: '1', cost: '75', fee: '0.75', netCost: '75.75', price: '75', converted: true, unconverted: [] }
+         { volume: '2', cost: '168', fee: '1.68', netCost: '169.68', price: '84.84', converted: true, unconverted: [] },
+         { volume: '1', cost: '100', fee: '1', netCost: '99', price: '99', converted: false, unconverted: [] },
+         { volume: '1', cost: '75', fee: '0.75', netCost: '75.75', price: '75.75', converted: true, unconverted: [] }
       ])
    })
 
@@ -145,10 +159,10 @@ describe('queryAggregations', () => {
       const { summary } = repository.queryAggregations({ filters: { base: 'BTC', quote: 'USD', includeAllQuotes: true } })
 
       expect(summary.buy.totals).toEqual({
-         volume: '3', cost: '330', fee: '3.3', netCost: '333.3', price: '110', converted: true, unconverted: []
+         volume: '3', cost: '330', fee: '3.3', netCost: '333.3', price: '111.1', converted: true, unconverted: []
       })
       expect(summary.sell.totals).toEqual({
-         volume: '1', cost: '160', fee: '1.6', netCost: '158.4', price: '160', converted: true, unconverted: []
+         volume: '1', cost: '160', fee: '1.6', netCost: '158.4', price: '158.4', converted: true, unconverted: []
       })
    })
 
@@ -160,7 +174,7 @@ describe('queryAggregations', () => {
 
       expect(runsOf(response)).toEqual([{ direction: 'buy', orders: ['OB', 'OD'] }])
       expect(response.rows[0]?.totals).toEqual({
-         volume: '2', cost: '200', fee: '2', netCost: '202', price: '100', converted: false, unconverted: []
+         volume: '2', cost: '200', fee: '2', netCost: '202', price: '101', converted: false, unconverted: []
       })
    })
 
@@ -203,7 +217,7 @@ describe('queryAggregations', () => {
 
       expect(response.rows[0]?.volume).toBe('1.5')
       expect(response.rows[0]?.totals).toEqual({
-         volume: '1', cost: '100', fee: '1', netCost: '101', price: '100', converted: false,
+         volume: '1', cost: '100', fee: '1', netCost: '101', price: '101', converted: false,
          unconverted: [{ quoteAsset: 'GBP', volume: '0.5' }]
       })
    })

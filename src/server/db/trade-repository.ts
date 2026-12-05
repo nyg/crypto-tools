@@ -354,7 +354,7 @@ function asSummarySide(side: SideFold, targetQuote: string, rateOn: RateOn): Sum
          cost: totals.cost.toString(),
          fee: totals.fee.toString(),
          netCost: totals.netCost.toString(),
-         price: totals.volume.eq(0) ? '0' : totals.cost.div(totals.volume).toFixed(totals.decimals)
+         price: totals.volume.eq(0) ? '0' : totals.netCost.div(totals.volume).toFixed(totals.decimals)
       })),
       totals: convertOrders(side.orders, targetQuote, rateOn)
    }
@@ -431,7 +431,7 @@ function asAggregation(run: { direction: string, orders: Order[] }, index: numbe
          cost: totals.cost.toString(),
          fee: totals.fee.toString(),
          netCost: totals.netCost.toString(),
-         price: totals.volume.eq(0) ? '0' : totals.cost.div(totals.volume).toFixed(totals.decimals)
+         price: totals.volume.eq(0) ? '0' : totals.netCost.div(totals.volume).toFixed(totals.decimals)
       })),
       orders
    }
@@ -472,14 +472,14 @@ function asOrder(orderKey: string, trades: TradeRow[]): Order {
    const cost = sum('cost')
    const fee = sum('fee')
 
-   // Kraken quotes each trade to the precision of the pair, so the weighted average
-   // is shown to the finest precision any of them used rather than to a guess.
-   const priceDecimals = Math.max(2, ...trades.map(trade => decimalCount(trade.price)))
-   const price = volume.eq(0) ? Big(0) : cost.div(volume)
-
    // A buy pays the fee on top of what it cost; a sell has it taken out of the
    // proceeds. The page this replaces added it either way, which overstated sells.
    const netCost = first.type === 'sell' ? cost.minus(fee) : cost.plus(fee)
+
+   // Kraken quotes each trade to the precision of the pair, so the weighted average
+   // is shown to the finest precision any of them used rather than to a guess.
+   const priceDecimals = Math.max(2, ...trades.map(trade => decimalCount(trade.price)))
+   const price = volume.eq(0) ? Big(0) : netCost.div(volume)
 
    return {
       orderId: first.ordertxid || '',

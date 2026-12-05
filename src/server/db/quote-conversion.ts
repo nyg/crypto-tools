@@ -87,7 +87,7 @@ export function convertOrders(orders: Order[], targetQuote: string, rateOn: Rate
       cost: cost.toFixed(),
       fee: fee.toFixed(),
       netCost: netCost.toFixed(),
-      price: volume.eq(0) ? null : cost.div(volume).toFixed(),
+      price: volume.eq(0) ? null : netCost.div(volume).toFixed(),
       converted,
       unconverted: [...unconverted].map(([quoteAsset, left]) => ({ quoteAsset, volume: left.toFixed() }))
    }

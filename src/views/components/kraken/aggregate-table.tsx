@@ -22,6 +22,8 @@ const sideColours: Record<string, string> = {
    sell: 'bg-rose-600/10 text-rose-700 dark:bg-rose-400/15 dark:text-rose-300'
 }
 
+const PRICE_HINT = 'Volume-weighted average price: the average price per unit, with bigger orders counting more. Fees included.'
+
 const decimalsIn = (value: string) => (String(value).split('.')[1] ?? '').length
 
 const decimalsOf = (values: string[], minimum: number) => Math.max(minimum, ...values.map(decimalsIn))
@@ -87,7 +89,9 @@ export default function AggregateTable({
                   <TableHead />
                   <TableHead />
                   <TableHead className="text-right">Volume</TableHead>
-                  <TableHead className="text-right">Average price</TableHead>
+                  <TableHead className="text-right">
+                     <span className="cursor-help underline decoration-dotted underline-offset-2" title={PRICE_HINT}>Average price</span>
+                  </TableHead>
                   <TableHead className="text-right">Cost</TableHead>
                   <TableHead className="text-right">Fee</TableHead>
                </TableRow>
@@ -183,7 +187,7 @@ export default function AggregateTable({
                         </TableCell>
                         <TableCell
                            className="text-right whitespace-nowrap"
-                           title={exact ? exact.price : title}>
+                           title={exact ? `${exact.price} including fee` : title}>
                            {amount('price')}
                         </TableCell>
                         <TableCell
@@ -222,7 +226,7 @@ export default function AggregateTable({
                            <TableCell className="text-right text-xs" title={order.volume}>
                               {asAmount(order.volume)}
                            </TableCell>
-                           <TableCell className="text-right text-xs" title={order.price}>
+                           <TableCell className="text-right text-xs" title={`${order.price} including fee`}>
                               {asAmount(order.price)}
                            </TableCell>
                            <TableCell
