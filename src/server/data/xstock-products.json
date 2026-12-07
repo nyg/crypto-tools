@@ -1,5 +1,5 @@
 {
-   "generatedAt": "2026-11-30",
+   "generatedAt": "2026-12-07",
    "source": "api.xstocks.fi, assets.backed.fi, documents.backed.fi",
    "products": {
       "A5G": {
@@ -775,6 +775,12 @@
          "isin": "CH1580495781",
          "underlyingIsin": "US1130041056",
          "slug": "brookfield-asset-management-xstock"
+      },
+      "BANKC": {
+         "symbol": "BANKCx",
+         "isin": "CH1580497399",
+         "underlyingIsin": "CNE1000001Z5",
+         "slug": "bank-of-china-xstock"
       },
       "BARC": {
          "symbol": "BARCx",
@@ -6397,6 +6403,12 @@
          "isin": "CH1588659594",
          "underlyingIsin": "JE00BMDZN391",
          "slug": "tp-icap-xstock"
+      },
+      "TCENT": {
+         "symbol": "TCENTx",
+         "isin": "CH1580497357",
+         "underlyingIsin": "KYG875721634",
+         "slug": "tencent-xstock"
       },
       "TDG": {
          "symbol": "TDGx",
