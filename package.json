@@ -46,7 +46,7 @@
       "cmdk": "1.1.1",
       "date-fns": "4.4.0",
       "fflate": "0.8.3",
-      "hono": "4.13.23",
+      "hono": "5.0.0",
       "lucide-react": "1.82.0",
       "modern-dijkstra": "1.1.2",
       "qs": "6.17.1",
