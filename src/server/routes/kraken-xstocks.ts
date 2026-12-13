@@ -49,7 +49,7 @@ async function requestedListings(tickers: string[]): Promise<TokenizedListing[]>
 
 app.post('/listings', async (c) => {
 
-   const body: { wordCount?: unknown } = await c.req.json().catch(() => ({}))
+   const body = await c.req.json<{ wordCount?: unknown }>().catch(() => ({ wordCount: undefined }))
    const wordCount = asWordCount(body.wordCount)
 
    try {
