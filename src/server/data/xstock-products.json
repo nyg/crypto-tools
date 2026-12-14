@@ -1,5 +1,5 @@
 {
-   "generatedAt": "2026-12-07",
+   "generatedAt": "2026-12-14",
    "source": "api.xstocks.fi, assets.backed.fi, documents.backed.fi",
    "products": {
       "A5G": {
@@ -254,6 +254,12 @@
          "underlyingIsin": "FR0000120073",
          "slug": "air-liquide-xstock"
       },
+      "AIAGR": {
+         "symbol": "AIAGRx",
+         "isin": "CH1580497472",
+         "underlyingIsin": "HK0000069689",
+         "slug": "aia-xstock"
+      },
       "AIG": {
          "symbol": "AIGx",
          "isin": "CH1580494131",
@@ -464,6 +470,12 @@
          "underlyingIsin": "US0404132054",
          "slug": "arista-networks-inc-xstock"
       },
+      "ANTAS": {
+         "symbol": "ANTASx",
+         "isin": "CH1580497670",
+         "underlyingIsin": "KYG040111059",
+         "slug": "anta-sports-products-xstock"
+      },
       "ANTO": {
          "symbol": "ANTOx",
          "isin": "CH1588658901",
@@ -595,6 +607,12 @@
          "isin": "CH1473121262",
          "underlyingIsin": "USN070592100",
          "slug": "asml-xstock"
+      },
+      "ASMPT": {
+         "symbol": "ASMPTx",
+         "isin": "CH1588658380",
+         "underlyingIsin": "KYG0535Q1331",
+         "slug": "asmpt-xstock"
       },
       "ASTS": {
          "symbol": "ASTSx",
@@ -854,6 +872,12 @@
          "underlyingIsin": "US1170431092",
          "slug": "brunswick-xstock"
       },
+      "BDWAP": {
+         "symbol": "BDWAPx",
+         "isin": "CH1588658299",
+         "underlyingIsin": "KYG1674K1013",
+         "slug": "budweiser-brewing-co-apac-xstock"
+      },
       "BDX": {
          "symbol": "BDXx",
          "isin": "CH1580494107",
@@ -1016,6 +1040,18 @@
          "underlyingIsin": "GB00B0744B38",
          "slug": "bunzl-xstock"
       },
+      "BOCHK": {
+         "symbol": "BOCHKx",
+         "isin": "CH1580497555",
+         "underlyingIsin": "HK2388011192",
+         "slug": "boc-hong-kong-xstock"
+      },
+      "BOCOM": {
+         "symbol": "BOCOMx",
+         "isin": "CH1580497514",
+         "underlyingIsin": "CNE100000205",
+         "slug": "bank-of-communications-xstock"
+      },
       "BOKF": {
          "symbol": "BOKFx",
          "isin": "CH1588662465",
@@ -1166,6 +1202,12 @@
          "underlyingIsin": "US09260D1072",
          "slug": "blackstone-xstock"
       },
+      "BYDCO": {
+         "symbol": "BYDCOx",
+         "isin": "CH1580497456",
+         "underlyingIsin": "CNE100000296",
+         "slug": "byd-xstock"
+      },
       "BYD": {
          "symbol": "BYDx",
          "isin": "CH1588663505",
@@ -1304,6 +1346,12 @@
          "underlyingIsin": "BMG2004J1036",
          "slug": "carnival-xstock"
       },
+      "CCONB": {
+         "symbol": "CCONBx",
+         "isin": "CH1580497373",
+         "underlyingIsin": "CNE1000002H1",
+         "slug": "china-construction-bank-xstock"
+      },
       "CDE": {
          "symbol": "CDEx",
          "isin": "CH1588660816",
@@ -1388,6 +1436,12 @@
          "underlyingIsin": "US1699051066",
          "slug": "choice-hotels-international-xstock"
       },
+      "CHONG": {
+         "symbol": "CHONGx",
+         "isin": "CH1580497647",
+         "underlyingIsin": "KYG211501005",
+         "slug": "china-hongqiao-xstock"
+      },
       "CHRD": {
          "symbol": "CHRDx",
          "isin": "CH1588662648",
@@ -1430,11 +1484,35 @@
          "underlyingIsin": "US1720621010",
          "slug": "cincinnati-financial-xstock"
       },
+      "CITIC": {
+         "symbol": "CITICx",
+         "isin": "CH1580497589",
+         "underlyingIsin": "HK0267001375",
+         "slug": "citic-xstock"
+      },
       "CI": {
          "symbol": "CIx",
          "isin": "CH1580493174",
          "underlyingIsin": "US1255231003",
          "slug": "the-cigna-xstock"
+      },
+      "CKAH": {
+         "symbol": "CKAHx",
+         "isin": "CH1588658018",
+         "underlyingIsin": "KYG2177B1014",
+         "slug": "ck-asset-xstock"
+      },
+      "CKHUT": {
+         "symbol": "CKHUTx",
+         "isin": "CH1580497605",
+         "underlyingIsin": "KYG217651051",
+         "slug": "ck-hutchison-xstock"
+      },
+      "CKINF": {
+         "symbol": "CKINFx",
+         "isin": "CH1588658034",
+         "underlyingIsin": "BMG2178K1009",
+         "slug": "ck-infrastructure-xstock"
       },
       "CLF": {
          "symbol": "CLFx",
@@ -1447,6 +1525,24 @@
          "isin": "CH1580496375",
          "underlyingIsin": "US1844961078",
          "slug": "clean-harbors-xstock"
+      },
+      "CLINS": {
+         "symbol": "CLINSx",
+         "isin": "CH1580497415",
+         "underlyingIsin": "CNE1000002L3",
+         "slug": "china-life-insurance-xstock"
+      },
+      "CLONP": {
+         "symbol": "CLONPx",
+         "isin": "CH1588658133",
+         "underlyingIsin": "CNE100000HD4",
+         "slug": "china-longyuan-power-xstock"
+      },
+      "CLPHD": {
+         "symbol": "CLPHDx",
+         "isin": "CH1588657994",
+         "underlyingIsin": "HK0002007356",
+         "slug": "clp-xstock"
       },
       "CLSK": {
          "symbol": "CLSKx",
@@ -1471,6 +1567,18 @@
          "isin": "CH1436219567",
          "underlyingIsin": "US20030N1019",
          "slug": "comcast-xstock"
+      },
+      "CMEND": {
+         "symbol": "CMENDx",
+         "isin": "CH1588658372",
+         "underlyingIsin": "KYG210961051",
+         "slug": "china-mengniu-dairy-xstock"
+      },
+      "CMERP": {
+         "symbol": "CMERPx",
+         "isin": "CH1588658471",
+         "underlyingIsin": "HK0144000764",
+         "slug": "china-merchants-port-xstock"
       },
       "CME": {
          "symbol": "CMEx",
@@ -1604,6 +1712,18 @@
          "underlyingIsin": "US03073E1055",
          "slug": "cencora-xstock"
       },
+      "COSC": {
+         "symbol": "COSCx",
+         "isin": "CH1580497621",
+         "underlyingIsin": "CNE1000002J7",
+         "slug": "cosco-shipping-xstock"
+      },
+      "COVEL": {
+         "symbol": "COVELx",
+         "isin": "CH1588658042",
+         "underlyingIsin": "HK0688002218",
+         "slug": "china-overseas-land-investment-xstock"
+      },
       "CPAY": {
          "symbol": "CPAYx",
          "isin": "CH1580495187",
@@ -1615,6 +1735,12 @@
          "isin": "CH1588662994",
          "underlyingIsin": "US1344291091",
          "slug": "the-campbells-xstock"
+      },
+      "CPETC": {
+         "symbol": "CPETCx",
+         "isin": "CH1580497506",
+         "underlyingIsin": "CNE1000002Q2",
+         "slug": "china-petroleum-chemical-xstock"
       },
       "CPNG": {
          "symbol": "CPNGx",
@@ -1633,6 +1759,12 @@
          "isin": "CH1580496813",
          "underlyingIsin": "US1331311027",
          "slug": "camden-property-trust-xstock"
+      },
+      "CRAUT": {
+         "symbol": "CRAUTx",
+         "isin": "CH1588658059",
+         "underlyingIsin": "CNE1000073Z4",
+         "slug": "chery-automobile-xstock"
       },
       "CRBG": {
          "symbol": "CRBGx",
@@ -1657,6 +1789,30 @@
          "isin": "CH1588664669",
          "underlyingIsin": "USG254571056",
          "slug": "credo-technology-xstock"
+      },
+      "CRESB": {
+         "symbol": "CRESBx",
+         "isin": "CH1588658331",
+         "underlyingIsin": "HK0291001490",
+         "slug": "china-resources-beer-holdings-xstock"
+      },
+      "CRESL": {
+         "symbol": "CRESLx",
+         "isin": "CH1580497639",
+         "underlyingIsin": "KYG2108Y1052",
+         "slug": "china-resources-land-xstock"
+      },
+      "CRESM": {
+         "symbol": "CRESMx",
+         "isin": "CH1588658265",
+         "underlyingIsin": "KYG2122G1064",
+         "slug": "china-resources-mixc-lifestyle-services-xstock"
+      },
+      "CRESP": {
+         "symbol": "CRESPx",
+         "isin": "CH1588658208",
+         "underlyingIsin": "HK0836012952",
+         "slug": "china-resources-power-xstock"
       },
       "CRH": {
          "symbol": "CRHx",
@@ -1718,11 +1874,23 @@
          "underlyingIsin": "US22160N1090",
          "slug": "costar-xstock"
       },
+      "CSHEE": {
+         "symbol": "CSHEEx",
+         "isin": "CH1580497431",
+         "underlyingIsin": "CNE1000002R0",
+         "slug": "china-shenhua-energy-xstock"
+      },
       "CSL": {
          "symbol": "CSLx",
          "isin": "CH1580496292",
          "underlyingIsin": "US1423391002",
          "slug": "carlisle-companies-xstock"
+      },
+      "CSPC": {
+         "symbol": "CSPCx",
+         "isin": "CH1588658224",
+         "underlyingIsin": "HK1093012172",
+         "slug": "cspc-pharmaceutical-xstock"
       },
       "CSX": {
          "symbol": "CSXx",
@@ -1747,6 +1915,24 @@
          "isin": "CH1588659057",
          "underlyingIsin": "GB00BD3VFW73",
          "slug": "convatec-xstock"
+      },
+      "CTFJW": {
+         "symbol": "CTFJWx",
+         "isin": "CH1588658125",
+         "underlyingIsin": "KYG211461085",
+         "slug": "chow-tai-fook-jewellery-xstock"
+      },
+      "CTINS": {
+         "symbol": "CTINSx",
+         "isin": "CH1588658356",
+         "underlyingIsin": "HK0000055878",
+         "slug": "china-taiping-insurance-xstock"
+      },
+      "CTPCA": {
+         "symbol": "CTPCAx",
+         "isin": "CH1588658323",
+         "underlyingIsin": "HK0293001514",
+         "slug": "cathay-pacific-airways-xstock"
       },
       "CTSH": {
          "symbol": "CTSHx",
@@ -2293,6 +2479,12 @@
          "isin": "CH1588659974",
          "underlyingIsin": "IT0003132476",
          "slug": "eni-xstock"
+      },
+      "ENNHL": {
+         "symbol": "ENNHLx",
+         "isin": "CH1588658521",
+         "underlyingIsin": "KYG3066L1014",
+         "slug": "enn-energy-xstock"
       },
       "ENPH": {
          "symbol": "ENPHx",
@@ -2876,11 +3068,23 @@
          "underlyingIsin": "US3695501086",
          "slug": "general-dynamics-xstock"
       },
+      "GEEL": {
+         "symbol": "GEELx",
+         "isin": "CH1588657960",
+         "underlyingIsin": "KYG3777B1032",
+         "slug": "geely-automobile-xstock"
+      },
       "GEHC": {
          "symbol": "GEHCx",
          "isin": "CH1580494669",
          "underlyingIsin": "US36266G1076",
          "slug": "ge-healthcare-technologies-xstock"
+      },
+      "GENTE": {
+         "symbol": "GENTEx",
+         "isin": "CH1588658067",
+         "underlyingIsin": "HK0027032686",
+         "slug": "galaxy-entertainment-xstock"
       },
       "GEN": {
          "symbol": "GENx",
@@ -3098,6 +3302,18 @@
          "underlyingIsin": "USG3922B1073",
          "slug": "genpact-xstock"
       },
+      "HAIDL": {
+         "symbol": "HAIDLx",
+         "isin": "CH1588658463",
+         "underlyingIsin": "KYG4290A1013",
+         "slug": "haidilao-international-xstock"
+      },
+      "HAIER": {
+         "symbol": "HAIERx",
+         "isin": "CH1580497654",
+         "underlyingIsin": "CNE1000048K8",
+         "slug": "haier-smart-home-xstock"
+      },
       "HALO": {
          "symbol": "HALOx",
          "isin": "CH1588661350",
@@ -3206,6 +3422,18 @@
          "underlyingIsin": "US4330001060",
          "slug": "hims-hers-xstock"
       },
+      "HKCGA": {
+         "symbol": "HKCGAx",
+         "isin": "CH1588658083",
+         "underlyingIsin": "HK0003000038",
+         "slug": "hong-kong-and-china-gas-xstock"
+      },
+      "HKEXC": {
+         "symbol": "HKEXCx",
+         "isin": "CH1580497548",
+         "underlyingIsin": "HK0388045442",
+         "slug": "hong-kong-exchanges-and-clearing-xstock"
+      },
       "HLI": {
          "symbol": "HLIx",
          "isin": "CH1588662291",
@@ -3241,6 +3469,12 @@
          "isin": "CH1588661129",
          "underlyingIsin": "US4227041062",
          "slug": "hecla-mining-xstock"
+      },
+      "HNDLD": {
+         "symbol": "HNDLDx",
+         "isin": "CH1588658075",
+         "underlyingIsin": "HK0012000102",
+         "slug": "henderson-land-development-xstock"
       },
       "HNR1": {
          "symbol": "HNR1x",
@@ -3295,6 +3529,12 @@
          "isin": "CH1588661228",
          "underlyingIsin": "US4404521001",
          "slug": "hormel-foods-xstock"
+      },
+      "HRZRB": {
+         "symbol": "HRZRBx",
+         "isin": "CH1588658455",
+         "underlyingIsin": "KYG4602S1057",
+         "slug": "horizon-robotics-xstock"
       },
       "HR": {
          "symbol": "HRx",
@@ -3397,6 +3637,12 @@
          "isin": "CH1436219559",
          "underlyingIsin": "US4592001014",
          "slug": "international-business-machines-xstock"
+      },
+      "ICBC": {
+         "symbol": "ICBCx",
+         "isin": "CH1580497365",
+         "underlyingIsin": "CNE1000003G1",
+         "slug": "industrial-and-commercial-bank-of-china-xstock"
       },
       "ICE": {
          "symbol": "ICEx",
@@ -3704,6 +3950,18 @@
          "underlyingIsin": "IE00BY7QL619",
          "slug": "johnson-controls-international-xstock"
       },
+      "JDHLT": {
+         "symbol": "JDHLTx",
+         "isin": "CH1588658117",
+         "underlyingIsin": "KYG5074A1004",
+         "slug": "jd-health-international-xstock"
+      },
+      "JDLOG": {
+         "symbol": "JDLOGx",
+         "isin": "CH1588658315",
+         "underlyingIsin": "KYG5074S1012",
+         "slug": "jd-logistics-xstock"
+      },
       "JEF": {
          "symbol": "JEFx",
          "isin": "CH1588661384",
@@ -3745,6 +4003,12 @@
          "isin": "CH1564487200",
          "underlyingIsin": "US46641Q8371",
          "slug": "jpmorgan-ultra-short-income-xstock"
+      },
+      "JTGEX": {
+         "symbol": "JTGEXx",
+         "isin": "CH1588658273",
+         "underlyingIsin": "KYG4990A1040",
+         "slug": "j-t-global-express-xstock"
       },
       "J": {
          "symbol": "Jx",
@@ -3902,6 +4166,18 @@
          "underlyingIsin": "US50077B2079",
          "slug": "kratos-defense-security-solutions-xstock"
       },
+      "KUAI": {
+         "symbol": "KUAIx",
+         "isin": "CH1588657986",
+         "underlyingIsin": "KYG532631028",
+         "slug": "kuaishou-technology-xstock"
+      },
+      "KUNL": {
+         "symbol": "KUNLx",
+         "isin": "CH1588658489",
+         "underlyingIsin": "BMG5320C1082",
+         "slug": "kunlun-energy-xstock"
+      },
       "KVUE": {
          "symbol": "KVUEx",
          "isin": "CH1580494446",
@@ -3925,6 +4201,12 @@
          "isin": "CH1580496524",
          "underlyingIsin": "US5128161099",
          "slug": "lamar-advertising-xstock"
+      },
+      "LAOPG": {
+         "symbol": "LAOPGx",
+         "isin": "CH1588658448",
+         "underlyingIsin": "CNE100006JG0",
+         "slug": "laopu-gold-xstock"
       },
       "LAZ": {
          "symbol": "LAZx",
@@ -4075,12 +4357,6 @@
          "isin": "CH1580495245",
          "underlyingIsin": "US50212V1008",
          "slug": "lpl-financial-xstock"
-      },
-      "LPX": {
-         "symbol": "LPXx",
-         "isin": "CH1588663836",
-         "underlyingIsin": "US5463471053",
-         "slug": "louisiana-pacific-xstock"
       },
       "LRCX": {
          "symbol": "LRCXx",
@@ -4268,6 +4544,12 @@
          "underlyingIsin": "US58506Q1094",
          "slug": "medpace-xstock"
       },
+      "MEIT": {
+         "symbol": "MEITx",
+         "isin": "CH1580497530",
+         "underlyingIsin": "KYG596691041",
+         "slug": "meituan-xstock"
+      },
       "META": {
          "symbol": "METAx",
          "isin": "CH1436219229",
@@ -4309,6 +4591,18 @@
          "isin": "CH1588663778",
          "underlyingIsin": "US5962781010",
          "slug": "the-middleby-xstock"
+      },
+      "MINIMAX": {
+         "symbol": "MINIMAXx",
+         "isin": "CH1588667126",
+         "underlyingIsin": "KYG6181S1093",
+         "slug": "minimax-xstock"
+      },
+      "MIXU": {
+         "symbol": "MIXUx",
+         "isin": "CH1588658307",
+         "underlyingIsin": "CNE100006T36",
+         "slug": "mixue-xstock"
       },
       "MKC": {
          "symbol": "MKCx",
@@ -4357,6 +4651,12 @@
          "isin": "CH1588660535",
          "underlyingIsin": "FR001400AJ45",
          "slug": "michelin-xstock"
+      },
+      "MMG": {
+         "symbol": "MMGx",
+         "isin": "CH1588658232",
+         "underlyingIsin": "HK1208013172",
+         "slug": "mmg-xstock"
       },
       "MMM": {
          "symbol": "MMMx",
@@ -4556,6 +4856,12 @@
          "underlyingIsin": "US91879Q1094",
          "slug": "vail-resorts-xstock"
       },
+      "MTRCP": {
+         "symbol": "MTRCPx",
+         "isin": "CH1580497688",
+         "underlyingIsin": "HK0066009694",
+         "slug": "mtr-xstock"
+      },
       "MTSI": {
          "symbol": "MTSIx",
          "isin": "CH1580495062",
@@ -4741,6 +5047,12 @@
          "isin": "CH1588660139",
          "underlyingIsin": "FI0009000681",
          "slug": "nokia-xstock"
+      },
+      "NONG": {
+         "symbol": "NONGx",
+         "isin": "CH1580497563",
+         "underlyingIsin": "CNE100004272",
+         "slug": "nongfu-spring-xstock"
       },
       "NOV": {
          "symbol": "NOVx",
@@ -5174,6 +5486,18 @@
          "underlyingIsin": "US7010941042",
          "slug": "parker-hannifin-xstock"
       },
+      "PICC": {
+         "symbol": "PICCx",
+         "isin": "CH1580497597",
+         "underlyingIsin": "CNE100000593",
+         "slug": "picc-property-and-casualty-xstock"
+      },
+      "PICO": {
+         "symbol": "PICOx",
+         "isin": "CH1580497449",
+         "underlyingIsin": "CNE1000003X6",
+         "slug": "ping-an-insurance-group-co-of-china-xstock"
+      },
       "PINS": {
          "symbol": "PINSx",
          "isin": "CH1580496714",
@@ -5252,6 +5576,12 @@
          "underlyingIsin": "US73278L1052",
          "slug": "pool-xstock"
       },
+      "POPMT": {
+         "symbol": "POPMTx",
+         "isin": "CH1580497662",
+         "underlyingIsin": "KYG7170M1033",
+         "slug": "pop-mart-international-xstock"
+      },
       "POST": {
          "symbol": "POSTx",
          "isin": "CH1588664248",
@@ -5287,6 +5617,12 @@
          "isin": "CH1580494925",
          "underlyingIsin": "US69351T1060",
          "slug": "ppl-xstock"
+      },
+      "PRAD": {
+         "symbol": "PRADx",
+         "isin": "CH1588658166",
+         "underlyingIsin": "IT0003874101",
+         "slug": "prada-xstock"
       },
       "PRIM": {
          "symbol": "PRIMx",
@@ -5336,6 +5672,12 @@
          "underlyingIsin": "US74460D1090",
          "slug": "public-storage-xstock"
       },
+      "PSBOC": {
+         "symbol": "PSBOCx",
+         "isin": "CH1580497498",
+         "underlyingIsin": "CNE1000029W3",
+         "slug": "postal-savings-bank-of-china-xstock"
+      },
       "PSN.GB": {
          "symbol": "PSN.GBx",
          "isin": "CH1588658828",
@@ -5383,6 +5725,12 @@
          "isin": "CH1588664263",
          "underlyingIsin": "US6936561009",
          "slug": "pvh-xstock"
+      },
+      "PWAHL": {
+         "symbol": "PWAHLx",
+         "isin": "CH1588658109",
+         "underlyingIsin": "HK0006000050",
+         "slug": "power-assets-xstock"
       },
       "PWR": {
          "symbol": "PWRx",
@@ -5990,6 +6338,12 @@
          "underlyingIsin": "US83601L1026",
          "slug": "sotera-health-xstock"
       },
+      "SHEIN": {
+         "symbol": "SHEINx",
+         "isin": "CH1588660667",
+         "underlyingIsin": "KYG237451052",
+         "slug": "shein-xstock"
+      },
       "SHEL": {
          "symbol": "SHELx",
          "isin": "CH1588658661",
@@ -6014,11 +6368,29 @@
          "underlyingIsin": "DE0007236101",
          "slug": "siemens-xstock"
       },
+      "SINOT": {
+         "symbol": "SINOTx",
+         "isin": "CH1588658190",
+         "underlyingIsin": "HK3808041546",
+         "slug": "sinotruk-xstock"
+      },
+      "SINO": {
+         "symbol": "SINOx",
+         "isin": "CH1588658174",
+         "underlyingIsin": "HK0083000502",
+         "slug": "sino-land-xstock"
+      },
       "SIRI": {
          "symbol": "SIRIx",
          "isin": "CH1588662077",
          "underlyingIsin": "US8299331004",
          "slug": "sirius-xm-xstock"
+      },
+      "SITC": {
+         "symbol": "SITCx",
+         "isin": "CH1588658216",
+         "underlyingIsin": "KYG8187G1055",
+         "slug": "sitc-international-xstock"
       },
       "SITE": {
          "symbol": "SITEx",
@@ -6098,6 +6470,12 @@
          "underlyingIsin": "US86627T1088",
          "slug": "summit-therapeutics-xstock"
       },
+      "SMOIH": {
+         "symbol": "SMOIHx",
+         "isin": "CH1588658513",
+         "underlyingIsin": "KYG8245V1023",
+         "slug": "smoore-international-xstock"
+      },
       "SMR": {
          "symbol": "SMRx",
          "isin": "CH1500008722",
@@ -6122,6 +6500,12 @@
          "underlyingIsin": "US8330341012",
          "slug": "snap-on-xstock"
       },
+      "SNBIO": {
+         "symbol": "SNBIOx",
+         "isin": "CH1588658257",
+         "underlyingIsin": "KYG8167W1380",
+         "slug": "sino-biopharmaceutical-xstock"
+      },
       "SNDK": {
          "symbol": "SNDKx",
          "isin": "CH1500008748",
@@ -6133,6 +6517,12 @@
          "isin": "CH1588663331",
          "underlyingIsin": "US80689H1023",
          "slug": "schneider-national-xstock"
+      },
+      "SNDSC": {
+         "symbol": "SNDSCx",
+         "isin": "CH1588658141",
+         "underlyingIsin": "KYG7800X1079",
+         "slug": "sands-china-xstock"
       },
       "SNOW": {
          "symbol": "SNOWx",
@@ -6338,6 +6728,12 @@
          "underlyingIsin": "US8666741041",
          "slug": "sun-communities-xstock"
       },
+      "SUOPT": {
+         "symbol": "SUOPTx",
+         "isin": "CH1588658497",
+         "underlyingIsin": "KYG8586D1097",
+         "slug": "sunny-optical-technology-group-xstock"
+      },
       "SVT": {
          "symbol": "SVTx",
          "isin": "CH1588659438",
@@ -6349,6 +6745,12 @@
          "isin": "CH1580496615",
          "underlyingIsin": "US8545021011",
          "slug": "stanley-black-decker-xstock"
+      },
+      "SWPRP": {
+         "symbol": "SWPRPx",
+         "isin": "CH1588658091",
+         "underlyingIsin": "HK0000063609",
+         "slug": "swire-properties-xstock"
       },
       "SW": {
          "symbol": "SWx",
@@ -6379,6 +6781,12 @@
          "isin": "CH1580494289",
          "underlyingIsin": "US8718291078",
          "slug": "sysco-xstock"
+      },
+      "SZIGH": {
+         "symbol": "SZIGHx",
+         "isin": "CH1588658406",
+         "underlyingIsin": "KYG8087W1015",
+         "slug": "shenzhou-international-xstock"
       },
       "S": {
          "symbol": "Sx",
@@ -6511,6 +6919,12 @@
          "isin": "CH1473121429",
          "underlyingIsin": "US8725901040",
          "slug": "t-mobile-xstock"
+      },
+      "TNGYI": {
+         "symbol": "TNGYIx",
+         "isin": "CH1588658414",
+         "underlyingIsin": "KYG8878S1030",
+         "slug": "tingyi-xstock"
       },
       "TNL": {
          "symbol": "TNLx",
@@ -7184,6 +7598,18 @@
          "underlyingIsin": "US81663L2007",
          "slug": "genedx-xstock"
       },
+      "WHGRO": {
+         "symbol": "WHGROx",
+         "isin": "CH1588658158",
+         "underlyingIsin": "KYG960071028",
+         "slug": "wh-xstock"
+      },
+      "WHRFR": {
+         "symbol": "WHRFRx",
+         "isin": "CH1588658349",
+         "underlyingIsin": "KYG9593A1040",
+         "slug": "wharf-real-estate-investment-xstock"
+      },
       "WHR": {
          "symbol": "WHRx",
          "isin": "CH1588664420",
@@ -7249,6 +7675,12 @@
          "isin": "CH1580496227",
          "underlyingIsin": "US0844231029",
          "slug": "w-r-berkley-xstock"
+      },
+      "WRFHD": {
+         "symbol": "WRFHDx",
+         "isin": "CH1588658505",
+         "underlyingIsin": "HK0004000045",
+         "slug": "the-wharf-holdings-xstock"
       },
       "WRLD": {
          "symbol": "WRLDx",
@@ -7322,6 +7754,12 @@
          "underlyingIsin": "US88080T1043",
          "slug": "terawulf-xstock"
       },
+      "WUXIB": {
+         "symbol": "WUXIBx",
+         "isin": "CH1588658026",
+         "underlyingIsin": "KYG970081173",
+         "slug": "wuxi-biologics-xstock"
+      },
       "WU": {
          "symbol": "WUx",
          "isin": "CH1588664453",
@@ -7333,6 +7771,12 @@
          "isin": "CH1580495211",
          "underlyingIsin": "US9807451037",
          "slug": "woodward-xstock"
+      },
+      "WXXDC": {
+         "symbol": "WXXDCx",
+         "isin": "CH1588658364",
+         "underlyingIsin": "KYG9808A1058",
+         "slug": "wuxi-xdc-cayman-xstock"
       },
       "WYFI": {
          "symbol": "WYFIx",
@@ -7369,6 +7813,12 @@
          "isin": "CH1588662788",
          "underlyingIsin": "US98386P1021",
          "slug": "x-energy-xstock"
+      },
+      "XIAO": {
+         "symbol": "XIAOx",
+         "isin": "CH1580497480",
+         "underlyingIsin": "KYG9830T1067",
+         "slug": "xiaomi-xstock"
       },
       "XLE": {
          "symbol": "XLEx",
@@ -7448,11 +7898,29 @@
          "underlyingIsin": "US9892071054",
          "slug": "zebra-technologies-xstock"
       },
+      "ZHAOM": {
+         "symbol": "ZHAOMx",
+         "isin": "CH1588658430",
+         "underlyingIsin": "CNE1000004R6",
+         "slug": "zhaojin-mining-industry-xstock"
+      },
       "ZION": {
          "symbol": "ZIONx",
          "isin": "CH1588664503",
          "underlyingIsin": "US9897011071",
          "slug": "zions-bancorp-na-xstock"
+      },
+      "ZJGLD": {
+         "symbol": "ZJGLDx",
+         "isin": "CH1580497613",
+         "underlyingIsin": "HK0001200002",
+         "slug": "zijin-gold-international-xstock"
+      },
+      "ZJINNO": {
+         "symbol": "ZJINNOx",
+         "isin": "CH1588667134",
+         "underlyingIsin": "CNE100007SR6",
+         "slug": "zhongji-innolight-xstock"
       },
       "ZM": {
          "symbol": "ZMx",
