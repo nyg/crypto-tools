@@ -1,5 +1,5 @@
 {
-   "generatedAt": "2026-12-14",
+   "generatedAt": "2026-12-21",
    "source": "api.xstocks.fi, assets.backed.fi, documents.backed.fi",
    "products": {
       "A5G": {
@@ -896,6 +896,12 @@
          "underlyingIsin": "US3546131018",
          "slug": "franklin-templeton-xstock"
       },
+      "BEONE": {
+         "symbol": "BEONEx",
+         "isin": "CH1588667415",
+         "underlyingIsin": "CH1391448177",
+         "slug": "beone-medicines-xstock"
+      },
       "BETR": {
          "symbol": "BETRx",
          "isin": "CH1588664651",
@@ -1598,6 +1604,12 @@
          "underlyingIsin": "US2310211063",
          "slug": "cummins-xstock"
       },
+      "CMOBI": {
+         "symbol": "CMOBIx",
+         "isin": "CH1588667449",
+         "underlyingIsin": "HK0941009539",
+         "slug": "china-mobile-xstock"
+      },
       "CMS": {
          "symbol": "CMSx",
          "isin": "CH1580495401",
@@ -1627,6 +1639,12 @@
          "isin": "CH1588662523",
          "underlyingIsin": "US21874C1027",
          "slug": "core-main-xstock"
+      },
+      "CNOOC": {
+         "symbol": "CNOOCx",
+         "isin": "CH1588667431",
+         "underlyingIsin": "HK0883013259",
+         "slug": "cnooc-xstock"
       },
       "CNP": {
          "symbol": "CNPx",
@@ -4022,6 +4040,12 @@
          "underlyingIsin": "BE0003565737",
          "slug": "kbc-xstock"
       },
+      "KBLAM": {
+         "symbol": "KBLAMx",
+         "isin": "CH1588667407",
+         "underlyingIsin": "KYG5257K1076",
+         "slug": "kingboard-laminates-xstock"
+      },
       "KBR": {
          "symbol": "KBRx",
          "isin": "CH1588663927",
@@ -4190,6 +4214,12 @@
          "underlyingIsin": "US49845K1016",
          "slug": "klaviyo-xstock"
       },
+      "KYIV": {
+         "symbol": "KYIVx",
+         "isin": "CH1588667464",
+         "underlyingIsin": "USG5331N1012",
+         "slug": "kyivstar-xstock"
+      },
       "LAD": {
          "symbol": "LADx",
          "isin": "CH1588662598",
@@ -4267,6 +4297,12 @@
          "isin": "CH1580493695",
          "underlyingIsin": "US5024311095",
          "slug": "l3harris-technologies-xstock"
+      },
+      "LIAUTO": {
+         "symbol": "LIAUTOx",
+         "isin": "CH1588667456",
+         "underlyingIsin": "KYG5479M1050",
+         "slug": "li-auto-xstock"
       },
       "LII": {
          "symbol": "LIIx",
@@ -4357,6 +4393,12 @@
          "isin": "CH1580495245",
          "underlyingIsin": "US50212V1008",
          "slug": "lpl-financial-xstock"
+      },
+      "LPX": {
+         "symbol": "LPXx",
+         "isin": "CH1588663836",
+         "underlyingIsin": "US5463471053",
+         "slug": "louisiana-pacific-xstock"
       },
       "LRCX": {
          "symbol": "LRCXx",
@@ -5437,6 +5479,12 @@
          "isin": "CH1436219401",
          "underlyingIsin": "US7134481081",
          "slug": "pepsico-xstock"
+      },
+      "PETRCH": {
+         "symbol": "PETRCHx",
+         "isin": "CH1588667423",
+         "underlyingIsin": "CNE1000003W8",
+         "slug": "petrochina-xstock"
       },
       "PFE": {
          "symbol": "PFEx",
@@ -7771,6 +7819,12 @@
          "isin": "CH1580495211",
          "underlyingIsin": "US9807451037",
          "slug": "woodward-xstock"
+      },
+      "WXAPT": {
+         "symbol": "WXAPTx",
+         "isin": "CH1588667399",
+         "underlyingIsin": "CNE100003F19",
+         "slug": "wuxi-apptec-xstock"
       },
       "WXXDC": {
          "symbol": "WXXDCx",
