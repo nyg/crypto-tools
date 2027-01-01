@@ -22,7 +22,7 @@ jobs:
   release:
     permissions:
       contents: write
-    uses: nyg/workflows/.github/workflows/electrobun-release.yml@eb0f1a9148cbf5dda46771152873dc651eec0a6b # v1.2.0
+    uses: nyg/workflows/.github/workflows/electrobun-release.yml@2f1f82c3a21ce6c6afd63121b1cc44ddde7cb12c # v1.7.0
     with:
       bump: ${{ inputs.bump }}
       display-name: Crypto Tools
